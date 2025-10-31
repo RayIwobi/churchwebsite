@@ -1,0 +1,5 @@
+upload videos section
+link: https://studio.youtube.com/channel/UCldDcgyao9yoNPH53Sv4y8w/videos/upload?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D
+
+
+child naming video: https://youtu.be/vPWm5DYyX4c
